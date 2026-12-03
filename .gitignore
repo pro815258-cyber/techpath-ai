@@ -1,0 +1,39 @@
+# Secrets: commit .env.example, never .env
+.env
+.env.*
+!.env.example
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# Local data, models, uploads (keep large or private files out of git)
+/data/
+/uploads/
+*.log
+*.pkl
+*.joblib
+*.pt
+*.onnx
