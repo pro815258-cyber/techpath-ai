@@ -30,6 +30,8 @@ dist/
 build/
 
 # Local data, models, uploads (keep large or private files out of git)
+# /data/ holds real CVs and labelled real jobs downloaded from the team Drive: never commit them.
+# The repo keeps evaluation scripts, labels and synthetic CVs only (ARCHITECTURE.md 9.2).
 /data/
 /uploads/
 *.log
@@ -37,3 +39,6 @@ build/
 *.joblib
 *.pt
 *.onnx
+
+# Exception: the trained level classifier ships inside the shared package (ARCHITECTURE.md 11)
+!packages/ai-core/models/*.joblib
