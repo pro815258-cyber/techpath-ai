@@ -1,0 +1,29 @@
+@startuml
+left to right direction
+actor Student
+actor Admin
+
+rectangle "TechPath AI - Backend API" {
+  usecase "Register, Login, Refresh Token & Logout" as Auth
+  usecase "Manage Profile, Education, Experience, Projects, Interests & Skills" as Profile
+  usecase "Upload CV, Check Status & Review Extracted Skills" as CV
+  usecase "View Career Matches & Choose Target Career" as Career
+  usecase "Take Skill Assessment & View Results" as Assessment
+  usecase "View Market Gap & Trends" as Gap
+  usecase "Generate Roadmap & View Weekly Study Plan" as Roadmap
+  usecase "Track Progress, Complete Tasks & Submit Quizzes" as Progress
+  usecase "Use Chatbot / Tutor" as Chat
+  usecase "View Admin & System Analytics" as AdminAnalytics
+}
+
+Student -- Auth
+Student -- Profile
+Student -- CV
+Student -- Career
+Student -- Assessment
+Student -- Gap
+Student -- Roadmap
+Student -- Progress
+Student -- Chat
+Admin -- AdminAnalytics
+@enduml
